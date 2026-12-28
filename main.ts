@@ -1,0 +1,1 @@
+f=require('fs'),[p]=f.globSync('/input/*'),f.writeFileSync(`/output${p.slice(6,-2)}out`,[...(f.readFileSync(p)+'').replace(/([^\n])$/,'$1\n')].reverse().join``.split`\n`.reverse().join`\n`)
